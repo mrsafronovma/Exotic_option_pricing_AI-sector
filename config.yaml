@@ -1,0 +1,25 @@
+assets:
+  tickers: ["NVDA", "AMD", "TSM"]
+  benchmark: "SOXX"
+  start_date: "2023-01-01"
+  end_date: "2025-01-01"
+
+# Monte Carlo parameters
+mc_params:
+  n_paths: 10000      
+  n_steps: 252         
+  seed: 42             
+
+# Basket Variance Swap
+option_params:
+  T: 1.0               # Maturity in years
+  r: 0.045             # Risk-free rate (4.5%)
+  strike_vol: 0.45     # Volatility strike
+  notional: 1000000  
+  w_call: 1.0          # number of calls
+  w_put: 2.0           # number of puts
+
+# Пути к файлам
+paths:
+  raw_data: "data/raw_prices.parquet"
+  results: "artifacts"
