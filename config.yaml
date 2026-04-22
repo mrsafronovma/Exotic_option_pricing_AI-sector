@@ -19,7 +19,7 @@ option_params:
   w_call: 1.0          # number of calls
   w_put: 2.0           # number of puts
 
-# Пути к файлам
+# Root
 paths:
   raw_data: "data/raw_prices.parquet"
   results: "artifacts"
